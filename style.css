@@ -1,0 +1,506 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+body{
+    font-family: sans-serif;
+}
+header{
+    width: 100%;
+    height: 15vh;
+    background-color: black;
+}
+header .header{
+    width: 90%;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .header .logo h2{
+    color: white;
+    font-size: 1.5rem ;
+}
+header .header .nav-bar ul{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+header .header .nav-bar ul li{
+    padding: 10px;
+}
+header .header .nav-bar ul li:hover{
+    background-color: gray;
+}
+header .header .nav-bar ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px ;
+}
+header .header .button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+header .header .button li{
+    list-style: none;
+    padding: 7px;
+} 
+header .header .button li:hover{
+    background-color: gray;
+}
+header .header .button li i{
+    color: white;
+    font-size: 18px;
+}
+header .header .button button{
+    padding: 7px 10px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background-color: orange;
+} 
+header .header .toggle-bar{
+    display: none;
+}
+section{
+    width: 100%;
+    height: 85vh;
+    background-image: url(./images/image.png);
+    background-position: center;
+    background-size: cover;
+}
+.card-container{
+    width: 90%;
+    height: 250px;
+    margin: 50px auto 30px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.card-container .card{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+.card-container .card .image{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-container .card .image img{
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 5px solid orange;
+    
+}
+.card-container .card .content{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0px;
+}
+.card-container .card .content .detail{
+    color: white;
+    font-size: 1.2rem;
+}
+.card-container .card .content .button button{
+    padding: 7px 10px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background-color: orange;
+}
+.menu-container{
+    width: 90%;
+    margin: 50px auto 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.menu-container .menu-tittle h2{
+    font-size: 2rem;
+}
+.menu-container .menu-category button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    transform: all .3s ;
+    font-size: 15px;
+}
+.menu-container .menu-category button:focus{
+    background-color: black;
+    color: white;
+}
+.card-wrapper{
+    width: 90%;
+    margin: 50px auto 30px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card-wrapper .card{
+    width: 400px;
+    height: 400px;
+    border-radius: 16px;
+    background-color: rgba(0,0,0,0.8);
+    margin: auto;
+}
+.card-wrapper .card .image{
+    width: 100%;
+    height: 50%;
+    background-color: rgb(246, 243, 243);
+    border-radius: 16px 16px 0 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-wrapper .card .image img{
+    width: 175px;
+    height: 175px;
+    border-radius: 50%;
+}
+.card-wrapper .card .detail{
+    width: 90%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    margin: auto;
+    color: white;
+}
+.card-wrapper .card .detail h2{
+    font-size: 1.5rem;
+}
+.card-wrapper .card .detail p{
+    font-size: 1.2rem;
+}
+.card-wrapper .card .detail .btn1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.card-wrapper .card .detail .btn1 span{
+    font-size: 1rem;
+}
+.card-wrapper .card .detail .btn1 li {
+    list-style: none;
+    background-color: orange;
+    padding: 7px;
+    border-radius: 50%;
+}
+.card-wrapper .card .detail .btn1 li i{
+    font-size: 14px;
+}
+.content-feane{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0,0,0,0.8);
+    display: flex;
+
+}
+.content-feane .image{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content-feane .image img{
+    width: 500px;
+    height: 600px;
+}
+.content-feane .detail{
+    width: 40%;
+    height: 100%;
+    margin: auto;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 15px;
+}
+.content-feane .detail .title h1{
+    font-size: 2rem;
+}
+.content-feane .detail .content p{
+    font-size: 20px;
+}
+.content-feane .detail .btn1 button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background-color: orange;
+    font-size: 15px;
+}
+.footer{
+    width: 100%;
+    height: 100vh;
+}
+.footer .form-book{
+    width: 90%;
+    height: 75vh;
+    margin: auto;
+    display: flex;
+
+}
+.footer .form-book .form-container{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+.footer .form-book .form-container .form{
+    width: 90%;
+    height: 100%;
+    display: flex;
+    flex-direction: column ;
+    justify-content: center;
+    align-items: start;
+    gap: 15px;
+}
+.footer .form-book .form-container .form .input{
+    width: 90%;
+    background-color: bisque;
+    display: flex;
+    flex-direction: column;
+}
+.footer .form-book .form-container .form .input input{
+    width: 100%;
+    padding: 20px 25px;
+    outline: none;
+    font-size: 18px;
+}
+.footer .form-book .form-container .form .btn button{
+     padding: 10px 20px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background-color: orange;
+    font-size: 15px;
+}
+.footer .form h1{
+    font-size: 2rem;
+}
+.footer .form-book .map{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer .foot{
+    width: 100%;
+    height: 25vh;
+    background-color: rgba(0,0,0,0.8);
+}
+.footer .foot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer .foot h1{
+    color: white;
+}
+
+
+
+   
+
+/*Tablet*/
+@media screen and (min-width: 768px) and (max-width: 1032px){
+    .card-container{
+        grid-template-columns: repeat(1,1fr);
+        height: 350px;
+    }
+    .card-container .card .image img{
+        height: 100px;
+        width: 100px;
+    }
+    .card-wrapper{
+        grid-template-columns: repeat(1,1fr);
+    }
+    .card-wrapper .card{
+        width: 700px;
+        height: 500px;
+    }
+    .content-feane{
+        width: 100%;
+        height: 60vh;
+    }
+    .footer{
+        width: 100%;
+        height: 100%;
+    
+    }
+    .footer .form-book{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .footer .form-book .form-container{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .footer .form-book .map{
+        width: 100%;
+        height: 400px;
+        padding: 0;
+    
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+/*Mobile*/
+@media screen and (max-width: 767px) {
+    header{
+        width: 100%;
+        padding: 10px;
+    }
+    header > .header {
+        width: 100%;
+    }
+
+    header .header .nav-bar ul{
+        display: none;
+    }
+    header .header .button li{
+        display: none;
+    }
+    header .header .toggle-bar{
+        display: block;
+    }
+    header .header .toggle-bar i{
+        color: white;
+    }
+    .menu-container .menu-category button{
+    padding: 7px 15px;
+    }
+    .card-container{
+        grid-template-columns: repeat(1,1fr);
+        height: 350px;
+    }
+    .card-container .card .image img{
+        height: 100px;
+        width: 100px;
+    }
+    .card-wrapper{
+        grid-template-columns: repeat(1,1fr);
+    }
+    .card-wrapper .card{
+        width: 100%;
+        max-width: 350px;
+        height: 350px;
+        display: flex;
+        flex-direction: column;
+    }
+    .card-wrapper .card .image img{
+        width: 100px;
+        height: 100px;
+    }
+    .card-wrapper .card .detail h2{
+        font-size: 18px;
+    }
+    .card-wrapper .card .detail p{
+        font-size:15px;
+    }
+    .card-wrapper .card .detail .btn1{
+        font-size: 12px;
+    }
+    .content-feane{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .content-feane .image{
+        width: 100%;
+        height: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .content-feane .image img{
+        width: 100%;
+    max-width: 300px;
+    height: auto;
+    }
+    .content-feane .detail{
+        width: 90%;
+        height: 50%;
+        margin: auto;
+    }
+    .footer{
+        width: 100%;
+        height: 100%;
+    }
+    .footer .form-book{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 20px;
+    } 
+    .footer .form-book .form-container{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .footer .form-book .form-container .form .input input{
+        padding: 15px 20px;
+    }
+    .footer .form-book .map{
+        width: 1000px;
+        height: 400px;
+        display: flex;
+        align-items: center;
+        padding-left: 90px;
+    }
+    .footer .form-book .map iframe{
+     width: 100%;
+     height: 100%;   
+    }
+}
